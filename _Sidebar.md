@@ -1,6 +1,8 @@
+**Contents:**
+
 - [[Home]]
 - [[Web-UI]]
-- [[API]]
+- API
  - [[Kodi Plugin API]]
  - [[JSON-RPC]]
 - [[FAQ]]
