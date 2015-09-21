@@ -13,7 +13,7 @@ If you want to have full control over torrent streaming operations, with JSON-RP
 3. As soon as `check_torrent_added` returns `true`, get added torrent data using `get_last_added_torrent` method. This method will return a JSON object containing a torrent`s info-hash as a string (technically, this is an info-hash hexdigest) and the list of files in the torrent along with their sizes. The info-hash is used as a primary torrent ID for other JSON-RPC methods.
 4. Select a videofile from the torrent one way or another and send its index to YATP using `buffer_file` method.
 5. Check buffering status using `check_buffering_complete` method. You can also get buffering progress via `get_buffer_percent` method to show some feedback to a plugin user.
-6. As soon as `check_buffering_complete` returns `true`, construct a playable URL by combining a Kodi machine hostname or IP, the YATP server port number (8668 by default), `/stream` sub-path, and a URL-quoted relative path to the videofile obtained from `get_last_added_torrent` method, and then pass this URL for Kodi to play. For example, if a relative path to a videofile is `foo/bar baz.avi` then the full playable URL will be:
+6. As soon as `check_buffering_complete` returns `true`, construct a playable URL by combining a Kodi machine hostname or IP, the YATP server port number (`8668` by default), `/stream` sub-path, and a URL-quoted relative path to the videofile obtained from `get_last_added_torrent` method, and then pass this URL for Kodi to play. For example, if a relative path to a videofile is `foo/bar baz.avi` then the full playable URL will be:
 ```
 http://<Kodi hostname or IP>:8668/stream/foo/bar%20baz.avi
 ```
