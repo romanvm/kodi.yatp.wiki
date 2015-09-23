@@ -25,7 +25,7 @@ This call will add a torrent to the libtorrent session and, if the torrent conta
 ***
 **4.**
 ```
-plugin://plugin.video.yatp/?action=play&torrent=<url-encoded path to a .torrent file or a magnet link>
+plugin://plugin.video.yatp/?action=list_files&torrent=<url-encoded path to a .torrent file or a magnet link>
 ```
 This call will add a torrent to the libtorrent session and then display a list of videofiles as a Kodi virtual folder. Then you can select individual files to play.
 ***
