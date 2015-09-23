@@ -35,6 +35,6 @@ plugin://plugin.video.yatp/?action=play_file&info_hash=<torrent info-hash>&file_
 ```
 This call will start to play the N-th file in a torrent that has been previously added via `add_torrent` [[JSON-RPC]] call. The file index **N** must be valid, otherwise **IndexError** exception will be raised.
 
-**WARNING**: you **must** add a torrent before using this call, otherwise results will be unpredictable.
+**WARNING**: you **must** add a torrent to YATP (e.g. with `add_torrent` JSON-RPC method) before using this call, otherwise results will be unpredictable.
 
 Note: technically, `info_hash` parameter is not necessary here as it is not used in the code processing this URL, but it is strongly recommended to use unique playback links in Kodi, so torrent info-hash can be used as such unique ID.
