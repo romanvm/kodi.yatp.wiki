@@ -4,4 +4,3 @@
 - API
  - [[Kodi Plugin API]]
  - [[JSON-RPC]]
-- [[FAQ]]
