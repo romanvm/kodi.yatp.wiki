@@ -1,0 +1,1 @@
+![Sliding window](http://romanvm.github.io/kodi_repo/pictures/sliding-window.png)
