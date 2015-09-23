@@ -19,3 +19,5 @@ YATP uses special [[sliding window]] and [[controlled file serving]] algorithms 
 **Supported**: Windows, Linux x86-32/x86-64/ARMv6/ARMv7 (including OpenELEC), OS X x86-64. On those platforms YATP should work without problems.
 
 **Supported with issues**: Android ARMv7/x86. In Kodi for Android importing binary Python modules is seriously broken. YATP uses a "magic" workaround developed by guys from the [unofficial Russian Kodi forum](http://xbmc.ru), but this workaround may not work on some Android devices. There's nothing I can do here.
+
+YATP uses binary compiled [libtorrent](http://libtorrent.org) Python bindings (v. 0.16.19) for the platforms listed above. If you can compile statically linked Python bindings for libtorrent 0.16.19 for other platforms and share those compiled modules with me, I will gladly add support for that platforms in YATP.
