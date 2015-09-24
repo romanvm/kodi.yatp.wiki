@@ -13,6 +13,7 @@ YATP uses special [[sliding window]] and [[controlled file serving]] algorithms 
 - Support for multi-file torrents - you can select individual video files for playback.
 - Support for magnet links, local and remote .torrent files.
 - Support for jump/seek to arbitrary parts of the video.
+- Web-UI for managing torrents.
 - Rich API for integration with other torrent plugins for Kodi.
 
 ##Supported platforms
