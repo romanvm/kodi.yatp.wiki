@@ -1,0 +1,1 @@
+YATP can be installed from "Video addons" section of [my Kodi addons repository](http://romanvm.github.io/kodi_repo).
