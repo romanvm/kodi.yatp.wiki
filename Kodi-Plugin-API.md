@@ -15,7 +15,7 @@ YATP accepts local paths and remote URLs for .torrent files, and magnet links. *
 ```
 plugin://plugin.video.yatp/?action=play&torrent=<url-encoded path to a .torrent file or a magnet link>&file_index=<N>
 ```
-This call will ad a torrent to the libtorrent session and start playing the N-th file in the torrent. The file index **N** must be valid, otherwise **IndexError** exception will be raised.
+This call will add a torrent to the libtorrent session and start playing the N-th file in the torrent. The file index **N** must be valid, otherwise **IndexError** exception will be raised.
 ***
 **3.**
 ```
