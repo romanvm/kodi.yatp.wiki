@@ -1,0 +1,7 @@
+* YATP fails to start on Windows systems if the current username contains non-ASCII characters (e.g. Russian). In this case use portable installation (start `kodi.exe` with `-p` parameter) from a folder that has only ASCII characters in its name.
+
+* Initial buffering sometimes takes too long. Please be patient. YATP starts playback as soon as all necessary pieces from a video file are downloaded.
+
+* Video jump/seek may not work on torrents with large piece size (>1-2MB). Such "big-piece" torrents are badly suited for streaming in general, so other issues may occur too. There's nothing can be done here because when it takes too long to download each of those large pieces because of their sheer size, such situation can hardly be called "streaming".
+
+* Web-UI shows incorrect download % value for torrents being streamed. This is normal.
