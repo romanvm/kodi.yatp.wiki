@@ -1,0 +1,75 @@
+## Torrents
+
+**Folder for downloading files**
+
+Specifies folder where torrents are downloaded to. If this setting is empty torrents are downloaded to Kodi cache folder.
+
+**Download speed limit** and **Upload speed limit**
+
+Total download/upload speed limits.
+
+**Enable seeding limits**
+
+Enables ratio and time limits for torrents. This setting requires Kodi restart.
+
+**Seeding ratio limit**
+
+Max. allowed upload/download ratio.
+
+**Keep torrents for**
+
+Max. allowed seeding time (hours).
+
+**Action for expired torrents**
+
+Specifies what to do with expired torrents.
+
+**Delete files for expired torrents**
+
+If the above option is set to "delete", torrents will be deleted along with their downloaded files. **Warning:** Files will be deleted permanently!
+
+##Streaming
+
+**Buffer duration (s)**
+
+At the beginning of video streaming YATP downloads the first piece of a video and tries to determine its duration. If video duration is determined successfully, then the initial buffer size is calculated based on this setting.
+
+**Fallback buffer size (MB)**
+
+If YATP fails to determine video duration, it uses this value as a fallback. For .ts/.m2ts videos this value is always used because YATP cannot determine duration of those files.
+
+**Sliding window length**
+
+The length of the [[sliding window]] in pieces. Higher values can increase download speed but also increases buffering time.
+
+##Web UI
+
+**Restrict access to web-UI**
+
+Protect YATP [[web-UI]] with login/password. Default login/password: **yatp**/**yatp**.
+
+##Advanced
+
+**YATP sever port**
+
+The port YATP built-in http sever listens to. YATP sever supports [[web-UI]] and [[JSON-RPC]] interfaces, and also serves videofiles to Kodi.
+
+**Torrent client port**
+
+The port used by YATP torrent-client that is based on [libtorrent](http://www.libtorrent.org) library. libtorrent supports automatic port-mapping via UPnP, so usually your network router is configured automatically. If automatic port-mapping fails for some reason, it is recommended to forward this port from you router to the machine that runs Kodi. Details on manual port-forwarding can be found in documentation for your network router model.
+
+**Store persistent torrent data on disk**
+
+Allows to continue torrent seeding after Kodi restart. It is recommended to enable this setting to avoid torrent "hit-and-running" i.e. downloading torrents without proper seeding.
+
+However, if this setting is enabled, YATP writes torrent resume data on disk every 30 seconds. Torrent resume data are stored in the YATP plugin profile folder. If your Kodi instance runs from a flash disk, this setting may be disabled to reduce flash memory degradation.
+
+**Enable peer encryption**
+
+Encrypt traffic between torrent peers.
+
+**Max. connections**
+
+The max. number of connections libtorrent initiates. For slower systems and/or older router models this setting can be decreased to improve overall system/network performance.
+
+
