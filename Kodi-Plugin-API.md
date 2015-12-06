@@ -15,7 +15,7 @@ YATP accepts local paths and remote URLs for .torrent files, and magnet links. *
 ```
 plugin://plugin.video.yatp/?action=play&torrent=<url-encoded path to a .torrent file or a magnet link>&file_index=<N>
 ```
-This call will add a torrent to the libtorrent session and start playing the N-th file in the torrent. The file index **N** must be valid, otherwise **IndexError** exception will be raised.
+This call will add a torrent to the libtorrent session and start playing the N-th videofile in the torrent. The file index **N** must be valid, otherwise **IndexError** exception will be raised. Note that YATP counts only videofiles. If a torrent includes files of other types, they are ignored.
 ***
 **3.**
 ```
@@ -33,7 +33,7 @@ This call will add a torrent to the libtorrent session and then display a list o
 ```
 plugin://plugin.video.yatp/?action=play_file&info_hash=<torrent info-hash>&file_index=<N>
 ```
-This call will start to play the N-th file in a torrent that has been previously added via `add_torrent` [[JSON-RPC]] call. The file index **N** must be valid, otherwise **IndexError** exception will be raised.
+This call will start to play the N-th videofile in a torrent that has been previously added via `add_torrent` [[JSON-RPC]] call. The file index **N** must be valid, otherwise **IndexError** exception will be raised.
 
 **WARNING**: you **must** add a torrent to YATP (e.g. with `add_torrent` JSON-RPC method) before using this call, otherwise results will be unpredictable.
 
