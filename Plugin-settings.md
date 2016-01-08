@@ -4,6 +4,8 @@
 
 Specifies folder where torrents are downloaded to. If this setting is empty torrents are downloaded to Kodi cache folder.
 
+**Warning**: YATP works as a normal torrent-client so it requires full space for downloading streamed files. Please make sure that you have enough space on the disk where YATP downloads files.
+
 **Download speed limit** and **Upload speed limit**
 
 Total download/upload speed limits.
@@ -36,7 +38,7 @@ At the beginning of video streaming YATP downloads the first piece of a video an
 
 **Fallback buffer size (MB)**
 
-If YATP fails to determine video duration, it uses this value as a fallback. For .ts/.m2ts videos this value is always used because YATP cannot determine duration of those files.
+If YATP fails to determine video duration, it uses this value as a fallback. For `.ts`/`.m2ts` videos this value is always used because YATP cannot determine duration of those files.
 
 **Sliding window length**
 
