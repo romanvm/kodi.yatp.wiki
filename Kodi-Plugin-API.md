@@ -37,4 +37,4 @@ This call will start to play the N-th videofile in a torrent that has been previ
 
 **WARNING**: you **must** add a torrent to YATP (e.g. with `add_torrent` JSON-RPC method) before using this call, otherwise results will be unpredictable.
 
-~~Note: technically, `info_hash` parameter is not necessary here~~. **WARNING**: starting from version **2.1** `info_hash` is mandatory!
+~~Note: technically, `info_hash` parameter is not necessary here~~. **WARNING**: starting from version **3.1** `info_hash` is mandatory!
