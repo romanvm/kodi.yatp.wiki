@@ -1,7 +1,7 @@
 # Yet Anoter Torrent Player
 
 Yet Anoter Torrent Player (YATP) is a torrent streaming video plugin for [Kodi](http://kodi.tv) mediacenter.
-It allows to watch video torrents in Kodi without the need to fully download them first. The plugin can also be used as a simple torrent-client.
+It allows to watch video torrents in Kodi while downloading them in the background. The plugin can also be used as a simple torrent-client.
 
 YATP uses special [[sliding window]] and [[controlled file serving]] algorithms to ensure uninterrupted video playback in Kodi. These algorithms also allow a user to jump/seed to any part of a video - after a short pause needed to download necessary pieces from the torrent playback will continue from a new position (it may not work with some torrents).
 
