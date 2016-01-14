@@ -8,7 +8,7 @@ plugin://plugin.video.yatp/?action=play&torrent=<url-encoded path to a .torrent 
 ```
 This call will add a torrent to the libtorrent session and start playing the biggest video file. Such call is optimal for "one title" torrents that contain one main videofile and (optionally) smaller sample file(s).
 
-YATP accepts local paths and remote URLs for .torrent files, and magnet links. **Warning**: paths on network filesystems (smb/nfs) are not supported!
+YATP accepts local paths and remote URLs for .torrent files, and magnet links.
 
 ***
 **2.**
