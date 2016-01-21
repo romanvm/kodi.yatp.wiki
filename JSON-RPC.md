@@ -15,6 +15,6 @@ If you want to have full control over torrent streaming operations, with JSON-RP
 5. Check buffering status using `check_buffering_complete` method. You can also get buffering progress via `get_buffer_percent` method to show some feedback to a plugin user.
 6. As soon as `check_buffering_complete` returns `true`, construct a playable URL by combining a Kodi machine hostname or IP, the YATP server port number (`8668` by default), `/stream` sub-path, and a URL-quoted relative path to the videofile obtained from `get_last_added_torrent` method, and then pass this URL for Kodi to play. For example, if a relative path to a videofile is `foo/bar baz.avi` then the full playable URL will be:
 ```
-http://<Kodi hostname or IP>:8668/stream/foo/bar%20baz.avi
+http://127.0.0.1:8668/stream/foo/bar%20baz.avi
 ```
 Note that a space in the filename is replaced with `%20`, i.e. the the filename is URL-quoted.
