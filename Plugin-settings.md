@@ -58,7 +58,7 @@ The port YATP built-in http sever listens to. YATP sever supports [[web-UI]] and
 
 **Torrent client port**
 
-The port used by YATP torrent-client that is based on [libtorrent](http://www.libtorrent.org) library. libtorrent supports automatic port-mapping via UPnP, so usually your network router is configured automatically. If automatic port-mapping fails for some reason, it is recommended to forward this port from you router to the machine that runs Kodi. Details on manual port-forwarding can be found in documentation for your network router model.
+The port used by YATP torrent-client that is based on [libtorrent](http://www.libtorrent.org) library. libtorrent supports automatic port-mapping via UPnP, so usually your network router is configured automatically. If automatic port-mapping fails for some reason, it is recommended to forward this port from your router to the machine on which Kodi runs. Details on manual port-forwarding can be found in the documentation for your network router model.
 
 **Store persistent torrent data on disk**
 
@@ -73,5 +73,3 @@ Encrypt traffic between torrent peers.
 **Max. connections**
 
 The max. number of connections libtorrent initiates. For slower systems and/or older router models this setting can be decreased to improve overall system/network performance.
-
-
