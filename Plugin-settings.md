@@ -4,7 +4,7 @@
 
 Specifies folder where torrents are downloaded to. If this setting is empty torrents are downloaded to Kodi cache folder.
 
-**Warning!!!** YATP works as a normal torrent-client so it requires full space for downloading streamed files. Please make sure that you have enough space on the disk where YATP downloads files to, and connect an external storage (a HDD or a flash drive) if necessary. This especially applies to embedded systems (Raspberry Pi, Android devices etc.) that have limited primary storage. 
+**Warning!!!** YATP works as a normal torrent-client so it requires full space for downloading streamed files. Make sure that you have enough space on the disk where YATP downloads files to, and connect an external storage (a HDD or a flash drive) if necessary. This especially applies to embedded systems (Raspberry Pi, Android devices etc.) that have limited primary storage. 
 
 **Download speed limit** and **Upload speed limit**
 
