@@ -7,3 +7,4 @@
  - [[Kodi Plugin API]]
  - [[JSON-RPC]]
 - [[Known Issues]]
+- [[Submitting Bug Reports]]
