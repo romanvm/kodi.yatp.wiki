@@ -62,7 +62,7 @@ The port used by YATP torrent-client that is based on [libtorrent](http://www.li
 
 **Store persistent torrent data on disk**
 
-Allows to continue torrent seeding after Kodi restart. It is recommended to enable this setting to avoid torrent "hit-and-running" i.e. downloading torrents without proper seeding.
+Allows to continue torrent seeding after Kodi restart. It is recommended to enable this setting to avoid torrent "hit-and-running", that is downloading torrents without proper seeding.
 
 However, if this setting is enabled, YATP writes torrent resume data on disk every 30 seconds. Torrent resume data are stored in the YATP plugin profile folder. If your Kodi instance runs from a flash disk, this setting may be disabled to reduce flash memory degradation.
 
