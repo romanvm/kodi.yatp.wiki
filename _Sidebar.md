@@ -1,9 +1,9 @@
 **Contents:**
 - [[Home]]
-- [[Plugin Settings]]
+- [[Configuring YATP]]
+ - [[Plugin Settings]]
 - [[Web-UI]]
 - API
  - [[Kodi Plugin API]]
  - [[JSON-RPC]]
 - [[Known Issues]]
-
