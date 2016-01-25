@@ -22,3 +22,9 @@ YATP uses special [[sliding window]] and [[controlled file serving]] algorithms 
 **Supported with issues**: Android ARMv7/x86. In Kodi for Android importing binary Python modules is seriously broken. Permission issues for binary libraries on Android worsen the situation even more. YATP uses a "magic" workaround developed by guys from the [unofficial Russian Kodi forum](http://xbmc.ru), but this workaround may not work on some Android devices. **There's nothing I can do here**. If YATP server fails to start and Kodi log contains the message: "Your platform is not supported" then, alas, you are out of luck.
 
 YATP uses binary compiled [libtorrent](http://libtorrent.org) Python bindings (v. 0.16.19) for the platforms listed above. If you can compile statically linked Python bindings for libtorrent 0.16.19 for other platforms and share those compiled modules with me, I will gladly add support for those platforms in YATP.
+
+##Configuring YATP
+
+YATP is configured using [[Plugin Settings]] dialog in Kodi. Make sure that you have set all necessary options before using YATP, especially **Folder for downloading files**.
+
+Initially all options are set to reasonable default values. Don't change option values if you don't know what they are for.
