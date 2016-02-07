@@ -3,7 +3,7 @@
 > Patrick "The Mentalist" Jane
 
 
-To submit bug reports use [the project's issue tracker](https://github.com/romanvm/kodi.yatp/issues). Open one ticked for one bug.
+To submit bug reports use [the project's issue tracker](https://github.com/romanvm/kodi.yatp/issues). Open one ticket for one bug.
 
 A bug report must include the following info:
 
