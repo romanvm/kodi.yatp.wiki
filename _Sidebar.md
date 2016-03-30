@@ -8,3 +8,5 @@
  - [[JSON-RPC]]
 - [[Known Issues]]
 - [[Submitting Bug Reports]]
+- [[script.module.libtorrent]]
+
