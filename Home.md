@@ -21,7 +21,7 @@ YATP uses special [[sliding window]] and [[controlled file serving]] algorithms 
 
 **Supported with issues**: Android ARMv7/x86. In Kodi for Android importing binary Python modules is seriously broken. Permission issues for binary libraries on Android worsen the situation even more. YATP uses a "magic" workaround developed by guys from the [unofficial Russian Kodi forum](http://xbmc.ru), but this workaround may not work on some Android devices. **There's nothing I can do here**.
 
-**Experimental support (untested)**: iOS. The newest [[script.module.libtorrent]] release includes python-libtorrent 1.0.9 binaries for iOS platform, so YATP may work on those devices too.
+**Experimental support (untested)**: iOS. The newest [[script.module.libtorrent]] release includes python-libtorrent binaries for iOS platform, so YATP may work on those devices too.
 
 YATP uses [[script.module.libtorrent]] library addon that provides a collection of binary compiled
 [libtorrent](http://www.libtorrent.org/) Python modules for various hardware/software platforms.
