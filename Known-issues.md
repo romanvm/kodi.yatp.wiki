@@ -5,3 +5,5 @@
 * Video jump/seek may not work on torrents with large piece size (>1-2MB). Such "big-piece" torrents are badly suited for streaming in general, so other issues may occur too. There's nothing can be done here because when it takes too long to download each of those large pieces because of their sheer size, such situation can hardly be called "streaming".
 
 * YATP shows incorrect download % value (close to 99%) for torrents that are being streamed. This is normal behavior.
+
+* [SPMC](http://spmc.semperpax.com/) is not supported because it requires its own compiled `libtorrent` library that is not available at this moment.
