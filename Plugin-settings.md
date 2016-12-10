@@ -77,3 +77,7 @@ Encrypt traffic between torrent peers.
 **Max. connections**
 
 The max. number of connections libtorrent initiates. For slower systems and/or older router models this setting can be decreased to improve overall system/network performance.
+
+**Timeout before pausing on a missing piece (s)**
+
+If during video streaming YATP stumbles upon a torrent piece that has not been downloaded yet, it waits for this piece for a specified amount of time and then pauses the video being played to continue waiting until the piece is downloaded. Bigger value prevents frequent pausing if a torrent has many "stalled" pieces, but Kodi may abort playback by timeout.
