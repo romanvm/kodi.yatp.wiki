@@ -4,7 +4,7 @@
 
 Specifies folder where torrents are downloaded to. If this setting is empty torrents are downloaded to Kodi cache folder.
 
-**Warning!!!** YATP works as a normal torrent-client so it requires full space for downloading streamed files. Make sure that you have enough space on the disk where YATP downloads files to, and connect an external storage (a HDD or a flash drive) if necessary. This especially applies to embedded systems (Raspberry Pi, Android devices etc.) that have limited primary storage. 
+**Warning!!!** YATP works as a normal torrent-client so it requires full space for downloading streamed files. Make sure that you have enough space on the disk where YATP downloads files to, and connect an external storage (a HDD or a flash drive) if necessary. This especially applies to embedded systems (Raspberry Pi, Android devices etc.) that have limited primary storage. For such systems downloading on an external storage is *strongly recommended*.
 
 **Download speed limit** and **Upload speed limit**
 
@@ -59,6 +59,10 @@ The port YATP built-in http sever listens to. YATP sever supports [[web-UI]] and
 **Torrent client port**
 
 The port used by YATP torrent-client that is based on [libtorrent](http://www.libtorrent.org) library. libtorrent supports automatic port-mapping via UPnP, so usually your network router is configured automatically. If automatic port-mapping fails for some reason, it is recommended to forward this port from your router to the machine on which Kodi runs. Details on manual port-forwarding can be found in the documentation for your network router model.
+
+**libtorrent version**
+
+The version of `libtorrent` library. This setting has a reasonable default value so change it only if you have serious issues with torrent downloading/streaming and if you know what you are doing. Note that your platform might not have a necessary version and in this case the closest available version is used.
 
 **Store persistent torrent data on disk**
 
