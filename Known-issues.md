@@ -6,4 +6,4 @@
 
 * YATP shows incorrect download % value (close to 99%) for torrents that are being streamed. This is normal behavior.
 
-* [SPMC](http://spmc.semperpax.com/) is not supported because it requires its own compiled `libtorrent` library that is not available at this moment.
+* [SPMC](http://spmc.semperpax.com/) is not supported because it requires its own compiled `libtorrent` library that is not available at this moment. It's completely up to [[script.module.libtorrent]] maintainers **if** (and when) this library will be built. 
