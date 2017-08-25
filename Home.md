@@ -5,7 +5,7 @@ It allows to watch video torrents in Kodi while downloading them in the backgrou
 
 YATP uses special [[sliding window]] and [[controlled file serving]] algorithms to ensure uninterrupted video playback in Kodi. These algorithms also allow a user to jump/seek to any part of a video - after a short pause needed to download necessary pieces playback will continue from a new position (it may not work with some torrents).
 
-**Main features:**
+## Main features
 
 - Video torrents playback in Kodi (avi, mkv, mp4, mov, ts, m2ts files).
 - Seeding after playback.
