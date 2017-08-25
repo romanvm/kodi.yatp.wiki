@@ -17,6 +17,7 @@ YATP uses special [[sliding window]] and [[controlled file serving]] algorithms 
 - Rich API for integration with other torrent plugins for Kodi.
 
 ##Supported platforms
+
 **Supported**: Windows, Linux x86-32/x86-64/ARMv6/ARMv7 (including OpenELEC), OS X x86-64. On those platforms YATP should work without problems.
 
 **Supported with issues**: Android ARMv7/x86. In Kodi for Android importing binary Python modules is seriously broken. Permission issues for binary libraries on Android worsen the situation even more. YATP uses a "magic" workaround developed by guys from the [unofficial Russian Kodi forum](http://xbmc.ru), but this workaround may not work on some Android devices. **There's nothing I can do here**.
